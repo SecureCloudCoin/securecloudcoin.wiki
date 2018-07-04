@@ -1,26 +1,28 @@
+# Masternode Setup Guide
 
-Prerequisites:
+## Prerequisites
 
-1) wallet in sync on your client: https://github.com/SecureCloudCoin/securecloudcoin/releases/
-2) 12345 SC2 -> buy in presale: (link announcement)
+1) a wallet in sync on your local client: https://github.com/SecureCloudCoin/securecloudcoin/releases/
+2) 12345 SC2 -> buy in presale
 3) a VPS running ubuntu16.04 and ssh root access
 ---
 
-Operations:
+## Operations
 
 1) fully unlock your local wallet
-2) generate a new address with file -> receiveing addresses -> new and label it mn1
-3) go to the send tab, and make a transaction of exactly 12345 SC2 to the mn1 address
-4) wait for confirmations, then open the debug console and type "masternode outputs"
-5) take a note of the "txhash" : "123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxdf" and the "outputidx" : usually "0" or "1"
-6) in the the local debug console type "masternode genkey" and take note of the "8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxbf" key
-7) go at the vps where you have ssh root access and "wget link a mninstall.sh"
-8) then type bash "./mninstall.sh" and follow the onscreen instructions
-9) type "watch -n 10 securecloudcoin-cli mnsync status" and wait for full sync (RequestedMasternodeAssests: 999)
-10)go again at the local wallet's debug console and type "startmasternode alias "0" mn1"
+2) generate a new address with "file -> receiveing addresses" -> new and label it **mn1**
+3) go to the send tab, and make a transaction of exactly **12345 SC2** to the **mn1** address
+4) wait for confirmations, then open the debug console and type `masternode outputs`
+5) take a note of the `txhash: 123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxdf` and the `outputidx:` usually `0 or `1`
+6) in the the local debug console type `masternode genkey` and take note of the `8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxbf` key
+7) go at the vps where you have ssh root access and type `wget link a mninstall.sh`
+8) then type `bash ./mninstall.sh` and follow the onscreen instructions
+9) type "watch -n 10 securecloudcoin-cli mnsync status" and wait for full sync: `RequestedMasternodeAssests: 999`
+10) go again at the local wallet's debug console and type `startmasternode alias "0" mn1`
 
 Output will be:
+            `"alias" : "mn1",`
+            `"result" : "successful",`
+            `"error" : ""`
 
-            "alias" : "mn1",
-            "result" : "successful",
-            "error" : ""
+## You're succesfully running an SC2 masternode!
