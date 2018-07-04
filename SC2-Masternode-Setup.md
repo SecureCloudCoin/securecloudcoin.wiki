@@ -1,4 +1,4 @@
-# Masternode Setup Guide
+# SC2 Masternode Setup Guide
 
 ## Prerequisites
 
