@@ -3,7 +3,7 @@
 ## Prerequisites
 
 1) a wallet in sync on your local client: [get it here](https://github.com/SecureCloudCoin/securecloudcoin/releases/)
-2) 12345 SC2 -> buy in presale
+2) 12345 SC2 -> [buy now in presale!](https://bitcointalk.org/index.php?topic=4597563.msg41497230#msg41497230)
 3) a VPS running ubuntu 16.04 and ssh root access
 ---
 
