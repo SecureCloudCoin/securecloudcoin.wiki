@@ -2,9 +2,9 @@
 
 ## Prerequisites
 
-1) a wallet in sync on your local client: https://github.com/SecureCloudCoin/securecloudcoin/releases/
+1) a wallet in sync on your local client: [get it here](https://github.com/SecureCloudCoin/securecloudcoin/releases/)
 2) 12345 SC2 -> buy in presale
-3) a VPS running ubuntu16.04 and ssh root access
+3) a VPS running ubuntu 16.04 and ssh root access
 ---
 
 ## Operations
@@ -20,7 +20,7 @@
 9) type "watch -n 10 securecloudcoin-cli mnsync status" and wait for full sync: `RequestedMasternodeAssests: 999`
 10) go again at the local wallet's debug console and type `startmasternode alias "0" mn1`
 
-Output will be:
+### Output will be:
             `"alias" : "mn1",`
             `"result" : "successful",`
             `"error" : ""`
