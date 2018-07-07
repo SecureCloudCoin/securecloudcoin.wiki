@@ -17,7 +17,7 @@
 6) in the the local debug console type `masternode genkey` and take note of the `8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxbf` key
 7) go at the VPS where you have ssh root access and type `wget https://securecloudcoin.com/mninstall.sh`
 8) then type `bash ./mninstall.sh` and follow the onscreen instructions
-9) type "watch -n 10 securecloudcoin-cli mnsync status" and wait for full sync: `RequestedMasternodeAssests: 999`
+9) type `watch -n 10 securecloudcoin-cli mnsync status` and wait for full sync: `RequestedMasternodeAssests: 999`
 10) go again at the local wallet's debug console and type `startmasternode alias "0" mn1`
 
 ### Output will be:
