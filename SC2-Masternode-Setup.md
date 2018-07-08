@@ -10,7 +10,7 @@
 ## Operations
 
 1) fully unlock your local wallet
-2) generate a new address with "_file -> receiveing addresses -> new_" and label it **mn1**
+2) generate a new address with "_File -> receiveing addresses -> new_" and label it **mn1**
 3) go to the _Send_ tab, and make a transaction of exactly **12345 SC2** to the **mn1** address
 4) wait for confirmations, then open the _Debug console_ and type `masternode outputs`
 5) take a note of the **txhash:** `123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxdf` and the **outputidx:** usually `0` or `1`
