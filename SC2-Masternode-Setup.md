@@ -10,11 +10,11 @@
 ## Operations
 
 1) fully unlock your local wallet
-2) generate a new address with "file -> receiveing addresses -> new" and label it **mn1**
-3) go to the send tab, and make a transaction of exactly **12345 SC2** to the **mn1** address
-4) wait for confirmations, then open the debug console and type `masternode outputs`
+2) generate a new address with "_file -> receiveing addresses -> new_" and label it **mn1**
+3) go to the _Send_ tab, and make a transaction of exactly **12345 SC2** to the **mn1** address
+4) wait for confirmations, then open the _Debug console_ and type `masternode outputs`
 5) take a note of the **txhash:** `123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxdf` and the **outputidx:** usually `0` or `1`
-6) in the the local debug console type `masternode genkey` and take note of the `8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxbf` key
+6) in the local debug console type `masternode genkey` and take note of the `8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxbf` key
 7) go at the VPS where you have ssh root access and type `wget https://securecloudcoin.com/mninstall.sh`
 8) then type `bash ./mninstall.sh` and follow the onscreen instructions
 9) type `watch -n 10 securecloudcoin-cli mnsync status` and wait for full sync: `RequestedMasternodeAssests: 999`
