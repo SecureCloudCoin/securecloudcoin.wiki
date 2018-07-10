@@ -5,10 +5,10 @@
 
 ## You may like to know:
 
-[how to configure an SC2 Masternode v1.0.1](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-Setup).
+* **[How to configure an SC2 Masternode v1.0.1](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-Setup).**
 
-**how to update** an SC2 Masternode to v1.0.1 [**via binaries**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-update-(binaries)-instructions.).
+* **How to update** an SC2 Masternode to v1.0.1 [**via binaries**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-update-(binaries)-instructions.).
 
-**how to update** an SC2 Masternode to v1.0.1 [**via sources**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Windows-wallet-update-instructions).
+* **How to update** an SC2 Masternode to v1.0.1 [**via sources**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Windows-wallet-update-instructions).
 
-**how to update** an SC2 Windows wallet to v1.0.1 [**via binaries**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/Windows-wallet-update-instructions).
+* **How to update** an SC2 Windows wallet to v1.0.1 [**via binaries**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/Windows-wallet-update-instructions).
