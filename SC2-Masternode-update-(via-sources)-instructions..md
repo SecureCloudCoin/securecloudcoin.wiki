@@ -22,13 +22,17 @@
 
 ## Update
 
-`service SecureCloudCoin stop`
+`service SecureCloudCoin stop` #(if you installed via mninstall.sh you have it)
 
-### Check this way that's actually no daemon running
+### Check this way there's actually no daemon running
 
 `ps waux |grep -v grep|grep securecloudcoind`
 
-### confirm there is no output, or `killall -9 securecloudcoind` multiple times, until output is `no process killed`
+### confirm there is no output, or 
+
+`/usr/local/bin/securecloudcoin-cli stop`
+
+`killall -9 securecloudcoind` multiple times, until output is `no process killed`
 
 `./make install`
 
