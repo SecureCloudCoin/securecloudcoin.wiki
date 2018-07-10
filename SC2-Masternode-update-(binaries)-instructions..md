@@ -24,6 +24,8 @@
 
 ### confirm there is no output, or:
 
+`/usr/local/bin/securecloudcoin-cli stop`
+
 `killall -9 securecloudcoind` multiple times, until output is `no process killed`
 
 `mv -v securecloudcoin* /usr/local/bin`
