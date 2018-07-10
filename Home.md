@@ -9,6 +9,6 @@
 
 **how to update** an SC2 Masternode to v1.0.1 [**via binaries**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-update-(binaries)-instructions.).
 
-**how to update** an SC2 Masternode to v1.0.1 [**via sources**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-update-(via-sources)-instructions.).
+**how to update** an SC2 Masternode to v1.0.1 [**via sources**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Windows-wallet-update-instructions).
 
 **how to update** an SC2 Windows wallet to v1.0.1 [**via binaries**](https://github.com/SecureCloudCoin/securecloudcoin/wiki/Windows-wallet-update-instructions).
