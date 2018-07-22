@@ -17,8 +17,8 @@
 6) go at the VPS where you have ssh root access and type `wget https://securecloudcoin.com/mninstall.sh`
 7) then type `bash ./mninstall.sh` and follow the onscreen instructions
 8) type `watch -n 10 securecloudcoin-cli mnsync status` and wait for full sync: `RequestedMasternodeAssests: 999`
-9) in your local `securecloudcoin.conf` put `mn1 1.2.3.4:42523 8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxbf 123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxdf 0` where 1.2.3.4 is the address of your VPS instance and the rest are the informations you took note above. Then restart and unlock the wallet.
-10) in the local wallet's debug console and type `startmasternode alias "0" mn1`
+9) in your local securecloudcoin.conf put `mn1 1.2.3.4:42523 8xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxbf 123xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxdf 0` where 1.2.3.4 is the address of your VPS instance and the rest are the informations you took note above. Then restart and unlock the wallet again.
+10) in the local wallet's debug console type `startmasternode alias "0" mn1`
 ### Output will be:
             `"alias" : "mn1",`
             `"result" : "successful",`
