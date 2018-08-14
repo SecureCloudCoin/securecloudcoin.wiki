@@ -42,8 +42,8 @@ Look at the Blocks number, keep running the command until the blocks catch up  w
 ### 4. Now run:
 `securecloudcoin-cli masternode status`
 
-### 5a. If masternode has not started go to your wallet to the Mastenodes tab. Click on the button Start Missing. That should 
-work if not you will start it manually.
+### 5a. If masternode has not started go to your wallet to the Mastenodes tab. 
+Click on the button Start Missing. That should work if not you will start it manually.
 
 ### 5b. If the masternode is not starting: start MN manually
 Go to debug console  and type:
