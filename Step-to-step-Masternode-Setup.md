@@ -39,19 +39,16 @@ When its done type:
 
 Look at the Blocks number, keep running the command until the blocks catch up  with the current block. Check the current block on the explorer: [Block Explorer](https://explorer.securecloudcoin.com/)
 
-### 4. Now run:
-`securecloudcoin-cli masternode status`
-
-### 5a. If masternode has not started go to your wallet to the Mastenodes tab. 
+### 4a. Go to your wallet to the Mastenodes tab. 
 Click on the button Start Missing. That should work if not you will start it manually.
 
-### 5b. If the masternode is not starting: start MN manually
+### 4b. If the masternode is not starting: start MN manually
 Go to debug console  and type:
 `startmasternode alias 0 <alias>`
 
 Example: `startmasternode alias 0 MN1`
 
-### 6. Go back to Putty and run the command:
+### 5. Go back to Putty and run the command:
 `securecloudcoin-cli masternode status`
 
 If you got status 4 then congratulations your node is running well 
