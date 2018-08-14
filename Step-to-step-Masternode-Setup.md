@@ -12,6 +12,7 @@ Exemple: `GBHXXXXXXXXXXXXXXXXXXXJHGT`
 `masternode outputs`
 
 Save it on notepad.
+
 Exemple:
 `"txhash" : "fi62af6630d1ddf7c3d00b9f52a3ga7dc6cf819e05f04fff4cc1e1048607c5c9",`
 `"outputidx" : 1`
