@@ -5,7 +5,7 @@
 
 ## You may like to know:
 
-* **[How to configure an SC2 Masternode v1.0.1](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-Setup).**
+* **[Fast SC2 Masternode v1.0.1 configuration tutorial](https://github.com/SecureCloudCoin/securecloudcoin/wiki/SC2-Masternode-Setup).**
 
 * **[Step to step SC2 Masternode v1.0.1 configuration](https://github.com/SecureCloudCoin/securecloudcoin/wiki/Step-to-step-Masternode-Setup).**
 
