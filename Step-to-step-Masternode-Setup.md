@@ -6,13 +6,18 @@
 
 Save the generated private key on notepad
 
+Exemple: `GBHXXXXXXXXXXXXXXXXXXXJHGT`
+
 ### 3. In debug console type: 
 `masternode outputs`
 
 Save it on notepad.
+Exemple:
+`"txhash" : "fi62af6630d1ddf7c3d00b9f52a3ga7dc6cf819e05f04fff4cc1e1048607c5c9",`
+`"outputidx" : 1`
 
 ### 4. Go to Tools - Open Masternode Configuration, type in your masternode info:
-`ALIAS IP:PORT PRIVATEKEY MASTERNODEOUTPUT INDEX`
+`ALIAS IP:PORT MasternodeGenkeyResult Txhash Outputidx`
 Example: 
 
 `MN1 49.111.111.11:42523 GBHXXXXXXXXXXXXXXXXXXXJHGT HYTXXXXXXXXXXXXXXXXXHHYGF 1`
@@ -24,6 +29,9 @@ Example:
 # VPS SETUP
 ### 1. Run each line one at a time in putty:
 `wget -N https://securecloudcoin.com/mninstall.sh`
+
+and then
+
 `bash mninstall.sh`
 
 ### 2. You will be prompted to type **YES** to use precompiled binaries. **Type YES. In caps.**
