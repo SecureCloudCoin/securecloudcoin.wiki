@@ -1,12 +1,12 @@
 # WALLET COMMANDS
-### 1.  Create a wallet named `MN1` and send `12345` coins to it. Wait for 16 confirmations. -> [buy now on CryptoBridge!](https://wallet.crypto-bridge.org/market/BRIDGE.SC2_BRIDGE.BTC)
+### 1.  Create a ned address named `MN1` and send `12345` coins to it. Wait for 16 confirmations. -> [buy now on CryptoBridge!](https://wallet.crypto-bridge.org/market/BRIDGE.SC2_BRIDGE.BTC)
 
 ### 2.  In debug console type: 
 `masternode genkey`
 
 Save the generated private key on notepad
 
-Exemple: `GBHXXXXXXXXXXXXXXXXXXXJHGT`
+Exemple: `87HXXXXXXXXXXXXXXXXXXXJHGT`
 
 ### 3. In debug console type: 
 `masternode outputs`
@@ -49,7 +49,7 @@ When its done type:
 Look at the Block number, keep running the command until the blocks catch up  with the current block. Check the current block on the explorer: [Block Explorer](https://explorer.securecloudcoin.com/)
 
 ### 4a. Go to your wallet to the Mastenodes tab. 
-Click on the button Start Missing. That should work, if not you will start it manually.
+Click on the Start Missing button. That should work, if not you will start it manually:
 
 ### 4b. If the masternode is not starting: start MN manually
 Go to debug console  and type:
@@ -60,4 +60,4 @@ Example: `startmasternode alias 0 MN1`
 ### 5. Go back to Putty and run the command:
 `securecloudcoin-cli masternode status`
 
-If you got status 4 then congratulations your SC2 node is running fine.
+If you got status 4 then congratulations, your SC2 node is running fine.
